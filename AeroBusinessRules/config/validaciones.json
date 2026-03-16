@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-03-12",
+  "nomenclatura": {
+    "patron": "^ABR-[A-Z]{3}-[0-9]{3}-[a-z0-9]+(-[a-z0-9]+){1,3}$",
+    "prefijo": "ABR",
+    "separador": "-",
+    "descripcionMinPalabras": 2,
+    "descripcionMaxPalabras": 4
+  },
+  "camposObligatorios": [
+    "ID",
+    "Nombre",
+    "Dominio",
+    "Área Dueña",
+    "Responsable Funcional",
+    "Tipo de Registro",
+    "Fecha de Captura",
+    "Versión",
+    "Estado",
+    "Problema que Resuelve",
+    "Lógica de la Regla",
+    "Sistemas Fuente",
+    "Frecuencia de Aplicación",
+    "Nivel de Criticidad",
+    "Fecha de Vigencia",
+    "Creado por"
+  ],
+  "valoresPermitidos": {
+    "dominio": ["COM", "CUS"],
+    "tipoRegistro": ["Nueva Regla", "Modificación", "Documentación Existente"],
+    "estado": ["Borrador", "En Revisión", "Activa", "Inactiva"],
+    "frecuencia": ["Tiempo Real", "Batch Diario", "Batch Semanal", "Batch Mensual", "On-Demand"],
+    "criticidad": ["Alta", "Media", "Baja"]
+  },
+  "seccionesPlantillaCompleta": [
+    "PARTE 1: RESUMEN EJECUTIVO",
+    "PARTE 2: GUÍA PARA ÁREA DE NEGOCIO",
+    "PARTE 3: LÓGICA DE LA REGLA",
+    "PARTE 4: DICCIONARIO DE DATOS",
+    "PARTE 5: DEPENDENCIAS E INTEGRACIONES",
+    "PARTE 6: EJEMPLOS Y CASOS DE USO",
+    "PARTE 7: METADATOS Y CONTROL",
+    "PARTE 8: CHECKLIST DE COMPLETITUD",
+    "PARTE 9: HISTORIAL DE CAMBIOS"
+  ]
+}

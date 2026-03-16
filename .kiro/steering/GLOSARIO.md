@@ -1,0 +1,1 @@
+../../AeroBusinessRules/docs/GLOSARIO.md

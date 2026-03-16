@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-03-13",
+  "dominios": [
+    {
+      "codigo": "COM",
+      "nombre": "Comercial",
+      "nombreCompleto": "Comercial",
+      "descripcion": "Reglas relacionadas con ventas, canales de distribución, políticas comerciales y tarifas",
+      "responsable": {
+        "area": "Dirección Comercial",
+        "contacto": "comercial@aeromexico.com"
+      },
+      "aprobador": {
+        "nombre": "[Por definir]",
+        "cargo": "Director Comercial",
+        "correo": "[Por definir]"
+      },
+      "estado": "activo",
+      "reglasActivas": 0,
+      "ultimoConsecutivo": 0,
+      "fechaCreacion": "2026-03-12"
+    },
+    {
+      "codigo": "CUS",
+      "nombre": "Customer",
+      "nombreCompleto": "Customer",
+      "descripcion": "Reglas relacionadas con experiencia del cliente, servicio al cliente, satisfacción, programa de lealtad y beneficios",
+      "responsable": {
+        "area": "Dirección de Customer Experience",
+        "contacto": "customer@aeromexico.com"
+      },
+      "aprobador": {
+        "nombre": "[Por definir]",
+        "cargo": "Director de Customer Experience",
+        "correo": "[Por definir]"
+      },
+      "estado": "activo",
+      "reglasActivas": 0,
+      "ultimoConsecutivo": 0,
+      "fechaCreacion": "2026-03-13"
+    }
+  ],
+  "codigosReservados": ["ALL", "TMP", "TST", "DEV"],
+  "configuracion": {
+    "longitudCodigo": 3,
+    "longitudConsecutivo": 3,
+    "maxReglasPorDominio": 999,
+    "formatoID": "ABR-{CODIGO}-{CONSECUTIVO}-{descripcion}",
+    "extensionArchivo": ".md"
+  }
+}

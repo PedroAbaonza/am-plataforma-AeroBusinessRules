@@ -1,0 +1,49 @@
+{
+  "aerobusinessrules": {
+    "version": "1.0",
+    "lastUpdated": "2026-03-13",
+    "description": "Configuración de AeroBusinessRules - Sistema de Gestión de Reglas de Negocio",
+    
+    "steeringFiles": {
+      "catalogo": "../../AeroBusinessRules/steering/CATALOGO-DOMINIOS.md",
+      "nomenclatura": "../../AeroBusinessRules/steering/NOMENCLATURA-REGLAS.md",
+      "glosario": "../../AeroBusinessRules/docs/GLOSARIO.md"
+    },
+    
+    "plantillas": {
+      "simple": "../../AeroBusinessRules/plantillas/PLANTILLA-REGLA.md",
+      "completa": "../../AeroBusinessRules/plantillas/PLANTILLA-REGLA-COMPLETA.md"
+    },
+    
+    "config": {
+      "dominios": "../../AeroBusinessRules/config/dominios.json",
+      "validaciones": "../../AeroBusinessRules/config/validaciones.json",
+      "integraciones": "../../AeroBusinessRules/config/integraciones.json"
+    },
+    
+    "directorios": {
+      "reglas": "../../AeroBusinessRules/reglas",
+      "ejemplos": "../../AeroBusinessRules/ejemplos",
+      "docs": "../../AeroBusinessRules/docs"
+    },
+    
+    "workflow": {
+      "nota": "Scripts pendientes de validación con el equipo"
+    },
+    
+    "dominiosActivos": ["COM", "CUS"],
+    
+    "formatoID": "ABR-{DOMINIO}-{CONSECUTIVO}-{descripcion}",
+    
+    "camposObligatorios": [
+      "ID",
+      "Nombre",
+      "Dominio",
+      "Área Dueña",
+      "Responsable Funcional",
+      "Problema que Resuelve",
+      "Lógica de la Regla",
+      "Nivel de Criticidad"
+    ]
+  }
+}

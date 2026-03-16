@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-03-12",
+  "integraciones": {
+    "github": {
+      "enabled": true,
+      "repositorio": "aeromexico/aerobusinessrules-knowledge-base",
+      "branch": "main",
+      "pathReglas": "reglas/",
+      "webhooks": {
+        "onMerge": {
+          "enabled": true,
+          "action": "sync-to-kb"
+        },
+        "onPullRequest": {
+          "enabled": true,
+          "action": "validate-rule"
+        }
+      }
+    },
+    "knowledgeBase": {
+      "enabled": true,
+      "tipo": "vector-database",
+      "provider": "pinecone",
+      "config": {
+        "index": "aerobusinessrules-kb",
+        "namespace": "reglas",
+        "dimension": 1536,
+        "metric": "cosine"
+      },
+      "sync": {
+        "automatico": true,
+        "frecuencia": "on-merge",
+        "incluirMetadatos": true
+      }
+    },
+    "teams": {
+      "enabled": true,
+      "tenant": "aeromexico",
+      "canales": {
+        "general": "AeroBusinessRules",
+        "notificaciones": "AeroBusinessRules-Notificaciones",
+        "aprobaciones": "AeroBusinessRules-Aprobaciones"
+      },
+      "notificaciones": {
+        "nuevaRegla": true,
+        "aprobacionPendiente": true,
+        "reglaPublicada": true
+      }
+    },
+    "sistemas": {
+      "dataWarehouse": {
+        "tipo": "redshift",
+        "host": "[configurar]",
+        "database": "aeromexico_dw",
+        "schema": "reglas_negocio"
+      },
+      "api": {
+        "enabled": false,
+        "baseUrl": "[configurar]",
+        "endpoints": {
+          "listarReglas": "/api/v1/reglas",
+          "obtenerRegla": "/api/v1/reglas/{id}",
+          "buscarReglas": "/api/v1/reglas/search"
+        }
+      }
+    }
+  },
+  "exportacion": {
+    "formatos": ["markdown", "json", "pdf"],
+    "destinos": {
+      "s3": {
+        "enabled": false,
+        "bucket": "[configurar]",
+        "prefix": "aerobusinessrules/"
+      },
+      "confluence": {
+        "enabled": false,
+        "space": "[configurar]",
+        "parentPage": "[configurar]"
+      }
+    }
+  }
+}

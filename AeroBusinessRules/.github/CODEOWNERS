@@ -1,0 +1,10 @@
+# Code Owners - AeroBusinessRules
+
+# Dominios
+/reglas/COM/*  @director-comercial
+/reglas/CUS/*  @director-customer-experience
+
+# Steering y configuración
+/steering/*    @data-analytics
+/config/*      @data-analytics
+/plantillas/*  @data-analytics
