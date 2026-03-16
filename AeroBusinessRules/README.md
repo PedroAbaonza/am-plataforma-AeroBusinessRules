@@ -2,7 +2,7 @@
 
 **Versión**: 1.0  
 **Estado**: ✅ Operacional  
-**Última actualización**: 2026-03-13  
+**Última actualización**: 2026-03-14  
 **Mantenido por**: Equipo Data & Analytics
 
 ---
